@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo</title>
+  <script type="module" crossorigin src="/assets/index-Ci2Pwisl.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Cxjdi1-a.css">
+</head>
+
+<body>
+    <label id="toggle-button">
+        <input type="checkbox" name="mode" id="mode">
+        <span></span>
+    </label>
+    
+    <div id="add-modal">
+        <form id="newTodoform">
+            <input type="text" name="todo" id="todo" placeholder="Add task">
+            <input id="date" type="date" name="date">
+            <button>Add Task</button>
+        </form>
+        <span id="message"></span>
+    </div>
+    <label for="start-month" id="current-month">
+
+        <input type="month" id="start-month" name="start-month">
+    </label>
+    <div id="todos">
+        <ul id="todosDaysList"> 
+        </ul>
+    </div>
+</body>
+
+</html>
